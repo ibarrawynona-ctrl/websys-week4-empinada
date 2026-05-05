@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PathFinder | Courses</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <script src="script.js"></script>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="Logo" />
+        <span>PathFinder</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="course.html" class="active">Course</a>
+        <a href="university.html">University</a>
+        <a href="career.html">Career</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="hero small">
+      <h1>Course Offer</h1>
+
+      <p class="subtitle">
+        Explore in-demand courses and career opportunities.
+      </p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="searchInput"
+          placeholder="Search courses..."
+          onkeyup="searchCourses()"
+        />
+        <button onclick="searchCourses()">🔍</button>
+      </div>
+
+      <section class="courses">
+        <div class="card">
+          <h2>BS Computer Science</h2>
+          <p>Software Engineer, AI Developer</p>
+        </div>
+        <div class="card">
+          <h2>BS Information Technology</h2>
+          <p>Web Developer, IT Support</p>
+        </div>
+        <div class="card">
+          <h2>BS Computer Engineering</h2>
+          <p>Hardware & Software Systems</p>
+        </div>
+        <div class="card">
+          <h2>BS Cybersecurity</h2>
+          <p>Security Analyst, Ethical Hacker</p>
+        </div>
+        <div class="card">
+          <h2>BS Data Science</h2>
+          <p>Data Analyst, Data Scientist</p>
+        </div>
+        <div class="card">
+          <h2>BS Information Systems</h2>
+          <p>Systems Analyst, IT Manager</p>
+        </div>
+        <div class="card">
+          <h2>BS Software Engineering</h2>
+          <p>Software Developer, QA Engineer</p>
+        </div>
+        <div class="card">
+          <h2>BS Multimedia Arts</h2>
+          <p>Graphic Designer, Animator</p>
+        </div>
+        <div class="card">
+          <h2>BS Business Administration</h2>
+          <p>Manager, Entrepreneur</p>
+        </div>
+        <div class="card">
+          <h2>BS Accountancy</h2>
+          <p>CPA, Financial Analyst</p>
+        </div>
+        <div class="card">
+          <h2>BS Marketing Management</h2>
+          <p>Marketing Specialist, Brand Manager</p>
+        </div>
+        <div class="card">
+          <h2>BS Hospitality Management</h2>
+          <p>Hotel Manager, Event Planner</p>
+        </div>
+        <div class="card">
+          <h2>BS Tourism Management</h2>
+          <p>Travel Consultant, Tour Guide</p>
+        </div>
+        <div class="card">
+          <h2>BS Nursing</h2>
+          <p>Registered Nurse, Healthcare Worker</p>
+        </div>
+        <div class="card">
+          <h2>BS Pharmacy</h2>
+          <p>Pharmacist, Medical Representative</p>
+        </div>
+        <div class="card">
+          <h2>BS Psychology</h2>
+          <p>Psychologist, HR Specialist</p>
+        </div>
+        <div class="card">
+          <h2>BS Civil Engineering</h2>
+          <p>Construction Engineer, Project Manager</p>
+        </div>
+        <div class="card">
+          <h2>BS Mechanical Engineering</h2>
+          <p>Mechanical Engineer, Designer</p>
+        </div>
+        <div class="card">
+          <h2>BS Electrical Engineering</h2>
+          <p>Electrical Engineer, Technician</p>
+        </div>
+        <div class="card">
+          <h2>BS Architecture</h2>
+          <p>Architect, Urban Planner</p>
+        </div>
+      </section>
+
+      <p id="noResults" style="display: none; text-align: center">
+        No courses found.
+      </p>
+      <script src="script.js"></script>
+    </main>
+    <footer>
+      <p>&copy; 2026 PathFinder. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

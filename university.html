@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PathFinder | University</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="Logo" />
+        <span>PathFinder</span>
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="course.html">Course</a>
+        <a href="university.html" class="active">University</a>
+        <a href="career.html">Career</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="hero small">
+      <h1>Top Universities</h1>
+
+      <p class="subtitle">
+        Compare leading universities based on tuition, location, and programs in
+        the U-Belt.
+      </p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="uniSearchInput"
+          placeholder="Search universities..."
+          onkeyup="searchUniversities()"
+        />
+        <button onclick="searchUniversities()">🔍</button>
+      </div>
+
+      <section class="courses">
+        <div class="card">
+          <h2>University of Santo Tomas</h2>
+          <p>📍 España, Manila</p>
+          <p>₱160k–₱190k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>Far Eastern University</h2>
+          <p>📍 Morayta, Manila</p>
+          <p>₱120k–₱150k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>National University</h2>
+          <p>📍 Sampaloc, Manila</p>
+          <p>₱80k–₱110k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>University of the East</h2>
+          <p>📍 Recto, Manila</p>
+          <p>₱90k–₱130k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>San Beda University</h2>
+          <p>📍 Mendiola, Manila</p>
+          <p>₱100k–₱140k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>Centro Escolar University</h2>
+          <p>📍 Mendiola, Manila</p>
+          <p>₱90k–₱120k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>Adamson University</h2>
+          <p>📍 Ermita, Manila</p>
+          <p>₱100k–₱140k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>Mapúa University</h2>
+          <p>📍 Intramuros, Manila</p>
+          <p>₱150k–₱200k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>Lyceum of the Philippines University</h2>
+          <p>📍 Intramuros, Manila</p>
+          <p>₱100k–₱150k/year</p>
+        </div>
+
+        <div class="card">
+          <h2>University of Manila</h2>
+          <p>📍 Ermita, Manila</p>
+          <p>₱60k–₱90k/year</p>
+        </div>
+      </section>
+
+      <p id="noResults" style="display: none; text-align: center; color: white">
+        No universities found.
+      </p>
+      <script src="script.js"></script>
+    </main>
+    <footer>
+      <p>&copy; 2026 PathFinder. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

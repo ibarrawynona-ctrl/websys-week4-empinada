@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PathFinder | Career</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">
+        <img src="logo.png" alt="Logo" />
+        <span>PathFinder</span>
+      </div>
+
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="course.html">Course</a>
+        <a href="university.html">University</a>
+        <a href="career.html" class="active">Career</a>
+        <a href="about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="hero small">
+      <h1>Career Paths</h1>
+
+      <p class="subtitle">
+        Discover exciting career opportunities based on your chosen college
+        course.
+      </p>
+
+      <div class="search-box">
+        <input
+          type="text"
+          id="careerSearchInput"
+          placeholder="Search careers..."
+          onkeyup="searchCareers()"
+        />
+        <button onclick="searchCareers()">🔍</button>
+      </div>
+
+      <section class="courses">
+        <div class="card">
+          <h2>Software Developer</h2>
+          <p>Build systems and apps</p>
+          <p><strong>₱30k–₱80k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Web Developer</h2>
+          <p>Create websites</p>
+          <p><strong>₱25k–₱70k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Data Analyst</h2>
+          <p>Analyze data insights</p>
+          <p><strong>₱30k–₱90k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Cybersecurity Analyst</h2>
+          <p>Protect systems</p>
+          <p><strong>₱40k–₱100k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Registered Nurse</h2>
+          <p>Healthcare services</p>
+          <p><strong>₱20k–₱45k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Pharmacist</h2>
+          <p>Dispense medicine</p>
+          <p><strong>₱25k–₱60k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Accountant</h2>
+          <p>Financial management</p>
+          <p><strong>₱25k–₱60k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Marketing Specialist</h2>
+          <p>Promote products</p>
+          <p><strong>₱25k–₱65k</strong></p>
+        </div>
+        <div class="card">
+          <h2>HR Specialist</h2>
+          <p>Manage employees</p>
+          <p><strong>₱20k–₱50k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Teacher</h2>
+          <p>Educate students</p>
+          <p><strong>₱18k–₱40k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Civil Engineer</h2>
+          <p>Build infrastructure</p>
+          <p><strong>₱28k–₱70k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Mechanical Engineer</h2>
+          <p>Design machines</p>
+          <p><strong>₱30k–₱75k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Electrical Engineer</h2>
+          <p>Power systems</p>
+          <p><strong>₱30k–₱80k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Architect</h2>
+          <p>Design buildings</p>
+          <p><strong>₱25k–₱70k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Graphic Designer</h2>
+          <p>Create visuals</p>
+          <p><strong>₱20k–₱50k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Animator</h2>
+          <p>Make animations</p>
+          <p><strong>₱25k–₱60k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Hotel Manager</h2>
+          <p>Manage hotels</p>
+          <p><strong>₱30k–₱80k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Chef</h2>
+          <p>Cook and manage kitchen</p>
+          <p><strong>₱20k–₱60k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Tour Guide</h2>
+          <p>Guide tourists</p>
+          <p><strong>₱15k–₱40k</strong></p>
+        </div>
+        <div class="card">
+          <h2>Entrepreneur</h2>
+          <p>Run a business</p>
+          <p><strong>Varies</strong></p>
+        </div>
+      </section>
+      <p id="noResults" style="display: none; text-align: center; color: white">
+        No careers found.
+      </p>
+      <script src="script.js"></script>
+    </main>
+    <footer>
+      <p>&copy; 2026 PathFinder. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
